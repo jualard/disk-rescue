@@ -1,0 +1,23 @@
+# Compilación y empaquetado
+build/
+dist/
+installer_out/
+*.spec
+*.ico
+
+# Entornos y caché Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Salidas locales y logs de rescate
+DiskRescue_Salida/
+*.log
+*.tmp
+
+# Sistema
+Thumbs.db
+desktop.ini
